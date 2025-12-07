@@ -33,11 +33,10 @@ Currently pursuing B.E. in CSE (Cyber Security), aiming to gain practical experi
 
 ### ⚙️ Tools & Platforms
 
--   **SIEM/Monitoring:** **Splunk**, ELK Stack
+-   **SIEM/Monitoring:** **Splunk**, Wazuh
 -   **Vulnerability Analysis:** **Nmap**, Burp Suite
 -   **Penetration Testing:** Metasploit
 -   **Network Analysis:** **Wireshark**
--   **Version Control:** Git, GitHub
 
 ---
 
